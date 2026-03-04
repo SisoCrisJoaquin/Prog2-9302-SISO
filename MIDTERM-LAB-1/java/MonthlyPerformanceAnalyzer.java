@@ -219,12 +219,6 @@ public class MonthlyPerformanceAnalyzer {
         System.out.printf("  %-12s | %18s | %8s%n", "Month", "Total Sales (M)", "Records");
         System.out.println("-------------------------------------------------------");
 
-        // We also count records per month for informational purposes
-        // but since we already aggregated, let's just show sales
-        // For record counts, we'd need a second pass — let's track both
-        // Actually, let's re-compute with counts
-        // We already have totals; let's just display what we have.
-
         for (Map.Entry<String, Double> entry : monthlySales.entrySet()) {
             String month = entry.getKey();
             double sales = entry.getValue();
